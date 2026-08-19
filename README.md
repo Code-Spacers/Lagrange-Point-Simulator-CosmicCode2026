@@ -1,3 +1,8 @@
+## 🚀 Live Demo
+
+[Launch the Lagrange Point Simulator](https://lagrange-point-simulator-cosmiccode2026-jps4jeezch4q5hl7c8gfhl.streamlit.app)
+
+
 # 🛰️ Lagrange Point Simulator — Cosmic Code 2026
 
 An interactive **Python + Streamlit** demonstration of the five Lagrange points (L1–L5) in the **circular restricted three-body problem (CR3BP)**.
