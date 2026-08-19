@@ -100,7 +100,7 @@ Then open the local Streamlit address displayed in the terminal.
 
 ## 🎬 Demo Video
 
-**Loom demo:** `https://www.loom.com/share/8d3349e686b14c23b38e693e5816283d`
+**Loom demo:** [Watch the 2–3 minute demo](https://www.loom.com/share/8d3349e686b14c23b38e693e5816283d)
 
 The required 2–3 minute Loom walkthrough should:
 
