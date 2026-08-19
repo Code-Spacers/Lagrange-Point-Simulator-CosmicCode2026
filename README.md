@@ -175,10 +175,10 @@ The implementation should be reviewed and understood by the team before submissi
 
 Before submitting:
 
-- [ ] Push the complete source code to GitHub.
-- [ ] Confirm `README.md` explains the approach, dependencies and run instructions.
-- [ ] Record the required **2–3 minute Loom** demo.
-- [ ] Replace `PASTE_YOUR_LOOM_LINK_HERE` in this README with the actual Loom URL.
-- [ ] Push the updated README to GitHub.
-- [ ] Submit the GitHub repository link in the required Google Form.
-- [ ] Confirm the Loom link is accessible to the judges.
+- [✓] Push the complete source code to GitHub.
+- [✓] Confirm `README.md` explains the approach, dependencies and run instructions.
+- [✓] Record the required **2–3 minute Loom** demo.
+- [✓] Replace `PASTE_YOUR_LOOM_LINK_HERE` in this README with the actual Loom URL.
+- [✓] Push the updated README to GitHub.
+- [✓] Submit the GitHub repository link in the required Google Form.
+- [✓] Confirm the Loom link is accessible to the judges.
